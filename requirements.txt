@@ -1,0 +1,10 @@
+pandas
+numpy
+sqlalchemy
+matplotlib
+seaborn
+requests
+beautifulsoup4
+lxml
+python-dotenv
+airflow
